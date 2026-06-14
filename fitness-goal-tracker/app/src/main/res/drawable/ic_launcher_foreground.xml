@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Active coral progress ring surrounding the energy mark -->
+    <path
+        android:pathData="M 54,22 A 32,32 0 1,1 53.9,22 Z"
+        android:strokeColor="#F97316"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Energetic power lightning symbol inside the safe zone -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M 54,26 L 36,58 L 51,58 L 47,82 L 72,48 L 57,48 Z" />
+        
+</vector>

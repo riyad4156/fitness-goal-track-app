@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Goal Tracker",
+  "description": "Track your personal fitness goals with detailed progress logs and beautiful dynamic charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
